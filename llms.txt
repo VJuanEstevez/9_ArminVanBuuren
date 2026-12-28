@@ -1,0 +1,19 @@
+# Armin, Simply the best
+
+> Página de fan sobre Armin van Buuren: trayectoria, seis sesiones en directo y las diez canciones imprescindibles.
+
+## Sitio
+
+- [Inicio](https://vjuanestevez.github.io/9_ArminVanBuuren/): retrato del DJ, bio y línea de tiempo.
+- [Trayectoria](https://vjuanestevez.github.io/9_ArminVanBuuren/#career): de Leiden al mainstage.
+- [Sesiones](https://vjuanestevez.github.io/9_ArminVanBuuren/#sets): seis sets en directo con vídeo.
+- [Canciones](https://vjuanestevez.github.io/9_ArminVanBuuren/#tracks): las diez canciones imprescindibles.
+- [Enlaces](https://vjuanestevez.github.io/9_ArminVanBuuren/#links): fuentes oficiales.
+
+## Fuentes oficiales
+
+- [Web oficial](https://www.arminvanbuuren.com/)
+- [A State of Trance](https://www.astateoftrance.com/)
+- [Armada Music](https://www.armadamusic.com/)
+- [YouTube](https://www.youtube.com/@ArminvanBuuren)
+- [Spotify](https://open.spotify.com/artist/0SfsnGyD8FpIN4U4WCkBZ5)

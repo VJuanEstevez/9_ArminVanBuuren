@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Armin van Buuren</title>
+  <defs>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#67e8f9" />
+      <stop offset="0.5" stop-color="#8b5cf6" />
+      <stop offset="1" stop-color="#f472b6" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#05030f" />
+  <!-- Auriculares -->
+  <path
+    d="M13.5 34 V30 a18.5 18.5 0 0 1 37 0 V34"
+    fill="none"
+    stroke="url(#neon)"
+    stroke-width="5"
+    stroke-linecap="round"
+  />
+  <rect x="9" y="30" width="9" height="16" rx="4.5" fill="url(#neon)" />
+  <rect x="46" y="30" width="9" height="16" rx="4.5" fill="url(#neon)" />
+  <!-- Letra A -->
+  <path
+    fill="url(#neon)"
+    fill-rule="evenodd"
+    d="M32 14 L48 50 H16 Z M32 27 L35.5 38 H28.5 Z M26 44 H38 L40 50 H24 Z"
+  />
+</svg>
