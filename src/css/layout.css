@@ -5,6 +5,8 @@
 .section {
   position: relative;
   isolation: isolate;
+  content-visibility: auto;
+  contain-intrinsic-size: auto 90rem;
   max-width: var(--max);
   margin-inline: auto;
   padding: clamp(4rem, 10vh, 7.5rem) var(--gutter) clamp(1.25rem, 3vh, 2.25rem);
@@ -33,6 +35,23 @@
   }
 }
 
+/* Tamaños estimados para content-visibility; `auto` recuerda el real tras renderizar */
+#career {
+  contain-intrinsic-size: auto 55rem;
+}
+
+#sets {
+  contain-intrinsic-size: auto 105rem;
+}
+
+#tracks {
+  contain-intrinsic-size: auto 165rem;
+}
+
+#links {
+  contain-intrinsic-size: auto 40rem;
+}
+
 .section__head {
   max-width: 52rem;
   margin-bottom: clamp(2.5rem, 6vw, 4rem);
@@ -45,7 +64,7 @@
     letter-spacing: -0.035em;
 
     em {
-      font-family: var(--font-serif);
+      font-family: var(--font-body);
       font-style: italic;
       font-weight: 400;
       color: var(--cyan);
@@ -118,7 +137,7 @@
 
 .timeline__year {
   padding-top: 0.15rem;
-  font-family: var(--font-mono);
+  font-family: var(--font-body);
   font-size: 0.74rem;
   letter-spacing: 0.06em;
   color: var(--cyan);
@@ -126,6 +145,8 @@
 
 /* Pie ------------------------------------------------------------------------ */
 .site-footer {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 10rem;
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
@@ -178,7 +199,6 @@
   border: 1px solid var(--line-strong);
   border-radius: 50%;
   box-shadow: var(--shadow);
-  backdrop-filter: blur(1rem) saturate(150%);
   backdrop-filter: blur(1rem) saturate(150%);
   cursor: pointer;
   transition:

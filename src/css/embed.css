@@ -80,7 +80,6 @@
   border-radius: 50%;
   box-shadow: 0 0.5rem 2rem rgba(5, 3, 15, 0.5);
   backdrop-filter: blur(0.6rem) saturate(150%);
-  backdrop-filter: blur(0.6rem) saturate(150%);
   transition:
     transform 0.3s ease,
     background-color 0.3s ease,
@@ -98,7 +97,7 @@
   bottom: 0.9rem;
   left: 0.9rem;
   padding: 0.32rem 0.55rem;
-  font-family: var(--font-mono);
+  font-family: var(--font-body);
   font-size: 0.66rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -106,6 +105,5 @@
   background: rgba(5, 3, 15, 0.55);
   border: 1px solid var(--line);
   border-radius: 0.3rem;
-  backdrop-filter: blur(0.5rem);
   backdrop-filter: blur(0.5rem);
 }

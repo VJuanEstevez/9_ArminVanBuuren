@@ -18,9 +18,7 @@
 
   /* Tipografía */
   --font-display: "Archivo Black", "Helvetica Neue", arial, sans-serif;
-  --font-serif: "Instrument Serif", georgia, "Times New Roman", serif;
   --font-body: "Space Grotesk", system-ui, -apple-system, sans-serif;
-  --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", monospace;
 
   /* Medidas */
   --max: 74rem;
@@ -28,8 +26,8 @@
   --radius: 1.5rem;
   --shadow: 0 2rem 4rem -1.75rem rgba(0, 0, 0, 0.9);
   --hero-image: image-set(
-    url("https://i.ytimg.com/vi/YtTls69zasM/mqdefault.jpg") 1x,
-    url("https://i.ytimg.com/vi/YtTls69zasM/maxresdefault.jpg") 2x
+    url("../../public/images/hero-320.webp") type("image/webp") 1x,
+    url("../../public/images/hero-1280.webp") type("image/webp") 2x
   );
 }
 

@@ -45,7 +45,7 @@
 @media (max-width: 44rem) {
   :root {
     /* En móvil se sirve siempre la miniatura ligera (16:9). */
-    --hero-image: url("https://i.ytimg.com/vi/YtTls69zasM/mqdefault.jpg");
+    --hero-image: url("../../public/images/hero-320.webp");
   }
 
   html {
@@ -63,7 +63,6 @@
   .to-top,
   .embed__play,
   .button--ghost {
-    backdrop-filter: blur(0.5rem);
     backdrop-filter: blur(0.5rem);
   }
 
@@ -112,7 +111,6 @@
     border: 1px solid var(--line);
     border-radius: 1rem;
     box-shadow: var(--shadow);
-    backdrop-filter: blur(1rem);
     backdrop-filter: blur(1rem);
   }
 
@@ -174,6 +172,23 @@
   .timeline__item {
     grid-template-columns: 3.5rem minmax(0, 1fr);
     gap: 0.9rem;
+  }
+
+  /* Estimaciones para content-visibility en una columna (ver layout.css) */
+  #career {
+    contain-intrinsic-size: auto 120rem;
+  }
+
+  #sets {
+    contain-intrinsic-size: auto 185rem;
+  }
+
+  #tracks {
+    contain-intrinsic-size: auto 330rem;
+  }
+
+  #links {
+    contain-intrinsic-size: auto 58rem;
   }
 }
 

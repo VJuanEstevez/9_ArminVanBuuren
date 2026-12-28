@@ -1,7 +1,7 @@
-const SECTION_OFFSET_RATIO = 0.3;
-
 /**
- * Marca con `aria-current` el enlace de navegación de la sección visible.
+ * Marca con `aria-current` el enlace de la sección visible.
+ * Usa IntersectionObserver en lugar de leer `offsetTop` en cada scroll:
+ * el navegador calcula las intersecciones sin reflows forzados.
  */
 export function initScrollSpy() {
   const links = Array.from(document.querySelectorAll('.site-nav a[href^="#"]'));
@@ -15,44 +15,42 @@ export function initScrollSpy() {
     })
     .filter((item) => item !== null);
 
-  if (sections.length === 0) {
+  if (sections.length === 0 || !("IntersectionObserver" in window)) {
     return;
   }
 
-  let ticking = false;
+  let currentLink = null;
 
-  const updateActiveSection = () => {
-    const marker = window.scrollY + window.innerHeight * SECTION_OFFSET_RATIO;
-    let current = sections[0];
+  /**
+   * @param {HTMLAnchorElement} link
+   */
+  const setCurrent = (link) => {
+    if (link === currentLink) {
+      return;
+    }
 
-    sections.forEach((item) => {
-      if (item.section.offsetTop <= marker) {
-        current = item;
-      }
-    });
-
-    sections.forEach((item) => {
-      if (item === current) {
-        item.link.setAttribute("aria-current", "location");
-      } else {
-        item.link.removeAttribute("aria-current");
-      }
-    });
-
-    ticking = false;
+    currentLink?.removeAttribute("aria-current");
+    link.setAttribute("aria-current", "location");
+    currentLink = link;
   };
 
-  window.addEventListener(
-    "scroll",
-    () => {
-      if (!ticking) {
-        ticking = true;
-        window.requestAnimationFrame(updateActiveSection);
-      }
+  // Zona de observación: el 30% superior de la ventana, como el marcador anterior.
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) {
+          return;
+        }
+
+        const item = sections.find(({ section }) => section === entry.target);
+
+        if (item) {
+          setCurrent(item.link);
+        }
+      });
     },
-    { passive: true }
+    { rootMargin: "0px 0px -70% 0px", threshold: 0 }
   );
 
-  window.addEventListener("resize", updateActiveSection);
-  updateActiveSection();
+  sections.forEach(({ section }) => observer.observe(section));
 }
